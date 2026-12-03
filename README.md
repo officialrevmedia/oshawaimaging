@@ -178,3 +178,16 @@ blog section, `sitemap.xml`, and from `ultrasound.html`, `abdominal-pelvic-ultra
 `patient-preparation.html` so they are not orphan pages.
 
 Meta descriptions on 13 pages were shortened to 160 characters or fewer so Google shows them in full.
+
+---
+
+## Changelog - 3 December 2026
+
+Two new articles: `kidney-bladder-ultrasound-oshawa-what-to-expect.html` (3 Dec 2026) and
+`ultrasound-referral-ohip-coverage-oshawa.html` (4 Dec 2026). Both carry BlogPosting, FAQ and breadcrumb
+schema and are linked from the blog index, the homepage blog section and `sitemap.xml`.
+
+Internal linking for the "ultrasound oshawa" push: the referral and OHIP guide links to every exam guide
+from one table, and is linked from `ultrasound.html`, `patient-preparation.html`, `faq.html` and the booking
+sections of the pelvic and thyroid guides. The kidney and bladder guide is linked from
+`abdominal-pelvic-ultrasound.html` and `patient-preparation.html`. No other pages changed.
