@@ -1,6 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18342776758"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18342776758');
+
+  // Phone number links
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (link) {
+      gtag('event', 'conversion', {'send_to': 'AW-18342776758/bJ_6CIKAv8QdELafwqpE'});
+    }
+  });
+
+  // Appointment request form (only counts when the form is filled in correctly)
+  document.addEventListener('submit', function (e) {
+    var form = e.target;
+    if (form && form.id === 'contactForm' && (!form.checkValidity || form.checkValidity())) {
+      gtag('event', 'conversion', {'send_to': 'AW-18342776758/StzmCPz_vsQdELafwqpE'});
+    }
+  }, true);
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page Not Found | Oshawa Advance Imaging</title>
