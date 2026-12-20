@@ -191,3 +191,12 @@ Internal linking for the "ultrasound oshawa" push: the referral and OHIP guide l
 from one table, and is linked from `ultrasound.html`, `patient-preparation.html`, `faq.html` and the booking
 sections of the pelvic and thyroid guides. The kidney and bladder guide is linked from
 `abdominal-pelvic-ultrasound.html` and `patient-preparation.html`. No other pages changed.
+
+---
+
+## Changelog - 20 December 2026
+
+**Temporary closure notice.** The clinic is closed for renovations and reopens Monday, January 11, 2027.
+A red notice bar sits at the top of every page, and a closure line was added to the hours on the home and
+contact pages. Both hide themselves from January 11, 2027. To remove them fully, delete the
+`RENOVATION NOTICE` block from each page and the `closure-note` elements.

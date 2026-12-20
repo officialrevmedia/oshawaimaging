@@ -818,3 +818,9 @@ ul { margin: 0 0 1em; padding-left: 1.2em; }
   .steps li { padding-left: 3rem; }
   .key-points li { padding-left: 1.7rem; }
 }
+
+/* ============ RENOVATION CLOSURE NOTICE (Dec 2026) ============ */
+.closure-bar { background: #B4232A; color: #fff; font-size: .95rem; line-height: 1.45; padding: .65rem 0; text-align: center; }
+.closure-bar strong { font-weight: 800; }
+@media print { .closure-bar { display: none !important; } }
+.closure-note { display: inline; color: #B4232A; }
