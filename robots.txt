@@ -1,5 +1,5 @@
-# robots.txt for Oshawa Advance Imaging
+# robots.txt for OA Imaging
 User-agent: *
 Allow: /
 
-Sitemap: https://www.oshawaadvanceimaging.ca/sitemap.xml
+Sitemap: https://www.oaimaging.ca/sitemap.xml

@@ -1,6 +1,6 @@
-# Oshawa Advance Imaging - Website
+# OA Imaging - Website
 
-Production-ready website for **Oshawa Advance Imaging**, a diagnostic ultrasound and X-ray clinic located at 115 Simcoe St S, Oshawa, ON.
+Production-ready website for **OA Imaging**, a diagnostic ultrasound and X-ray clinic located at 115 Simcoe St S, Oshawa, ON.
 
 Built as a fast, accessible, SEO-optimized static site. No build step and no dependencies - just HTML, CSS, and a small amount of vanilla JavaScript. Deploy it anywhere that serves static files (GitHub Pages, Netlify, Vercel, Cloudflare Pages, or standard web hosting).
 
@@ -27,9 +27,9 @@ To deploy, upload the entire contents of this folder to your host's web root.
 3. Under **Build and deployment**, set **Source** to *Deploy from a branch*, choose your branch (e.g. `main`) and the `/ (root)` folder, then save.
 4. Your site will be published at the URL shown on that page.
 
-If you use a custom domain (`www.oshawaadvanceimaging.ca`), add it under **Settings → Pages → Custom domain**, then create a `CNAME` file (GitHub can do this for you) and point your DNS at GitHub Pages.
+If you use a custom domain (`www.oaimaging.ca`), add it under **Settings → Pages → Custom domain**, then create a `CNAME` file (GitHub can do this for you) and point your DNS at GitHub Pages.
 
-> The site's canonical URLs, sitemap, and structured data all use `https://www.oshawaadvanceimaging.ca/`. If the production domain ever changes, update those references (see **Configuration** below).
+> The site's canonical URLs, sitemap, and structured data all use `https://www.oaimaging.ca/`. If the production domain ever changes, update those references (see **Configuration** below).
 
 ---
 
@@ -78,11 +78,11 @@ If you use a custom domain (`www.oshawaadvanceimaging.ca`), add it under **Setti
 
 This information is used across the site. If any of it changes, update it everywhere it appears (a project-wide find-and-replace is the quickest way).
 
-- **Name:** Oshawa Advance Imaging
+- **Name:** OA Imaging
 - **Address:** 115 Simcoe St S, Oshawa, ON L1H 4G7
 - **Phone:** +1 (905) 215-1815  ·  link form `tel:+19052151815`
 - **Fax:** +1 (905) 215-2145
-- **Email:** info@oshawaadvanceimaging.ca
+- **Email:** info@oaimaging.ca
 - **Hours:** Mon to Fri 9:00 AM to 6:00 PM, Sat 10:00 AM to 4:00 PM · Sun Closed
 - **Areas served:** Oshawa, Whitby, Courtice, Bowmanville, Ajax, Pickering, Clarington, Durham Region
 
@@ -104,7 +104,7 @@ This information is used across the site. If any of it changes, update it everyw
 
 **Photography.** The site ships with real clinic and imaging photography throughout (hero, reception, ultrasound, X-ray, musculoskeletal and more), all in `assets/img/` as web-optimized baseline JPEGs. To swap any image, replace the file in `assets/img/` (keep the same filename) or update the `src` on the relevant `<img>`.
 
-**The contact form.** `contact.html` and the home page include an appointment-request form. On submit, it opens the visitor's email app with a message to info@oshawaadvanceimaging.ca, pre-filled with their name, phone, email, requested service, preferred date, and message, ready to send. This requires no backend and works on any static host. If you later prefer the form to submit silently to a backend (for example Formspree, Netlify Forms, or your own endpoint), update the `#contactForm` handler in `assets/js/main.js`.
+**The contact form.** `contact.html` and the home page include an appointment-request form. On submit, it opens the visitor's email app with a message to info@oaimaging.ca, pre-filled with their name, phone, email, requested service, preferred date, and message, ready to send. This requires no backend and works on any static host. If you later prefer the form to submit silently to a backend (for example Formspree, Netlify Forms, or your own endpoint), update the `#contactForm` handler in `assets/js/main.js`.
 
 **The map.** The contact page and home page embed a Google Maps view of the address. No API key is required for the basic embed used here.
 
@@ -118,7 +118,7 @@ Works in all modern browsers (Chrome, Edge, Firefox, Safari) on desktop and mobi
 
 ---
 
-© Oshawa Advance Imaging. All rights reserved.
+© OA Imaging. All rights reserved.
 
 ---
 
@@ -200,3 +200,10 @@ sections of the pelvic and thyroid guides. The kidney and bladder guide is linke
 A red notice bar sits at the top of every page, and a closure line was added to the hours on the home and
 contact pages. Both hide themselves from January 11, 2027. To remove them fully, delete the
 `RENOVATION NOTICE` block from each page and the `closure-note` elements.
+
+**Rebrand to OA Imaging.** The clinic name is now OA Imaging and the site lives at `www.oaimaging.ca`.
+All page text, titles, structured data, the sitemap, robots file, web manifest and `CNAME` use the new
+name and domain. Public email is `info@oaimaging.ca`. New logo files (`assets/logo.png`,
+`assets/logo-white-bg.png`), icons and the social share image were added, the five clinic photos that
+showed the old sign were updated, and the five PDF forms in `forms/` carry the new header. The contact
+form script (`assets/js/main.js`) was left as is for now and still sends to the previous address.
